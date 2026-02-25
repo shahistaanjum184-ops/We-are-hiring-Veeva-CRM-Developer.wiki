@@ -4,11 +4,8 @@ We are seeking a skilled Senior Veeva CRM Developer to design, configure, and ma
 
 ﻿Locations:
 
-India
-Ukraine
-Poland
-Moldova
-Georgia﻿
+India; Bangalore
+
 Job Responsibilities:
 
 Configure and customize Veeva CRM applications, including dashboards, workflows, and user profiles;
